@@ -1,0 +1,21 @@
+{
+  "name": "bloom-and-bliss-flower-shop",
+  "version": "1.0.0",
+  "description": "A premium online flower shop demo built with Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "flowers",
+    "ecommerce",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
